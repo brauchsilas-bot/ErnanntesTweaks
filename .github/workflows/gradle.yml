@@ -25,12 +25,13 @@ jobs:
         with:
           gradle-version: '8.12'
 
-      - name: Minecraft Fabric Mod bauen
+      - name: Minecraft Mod bauen
         run: gradle build
+        working-directory: ErnanntesTweaks/ErnanntesTweaks
 
-      - name: JAR-Datei hochladen
+      - name: JAR speichern
         uses: actions/upload-artifact@v4
         with:
           name: ErnanntesTweaks
-          path: '**/build/libs/*.jar'
+          path: ErnanntesTweaks/ErnanntesTweaks/build/libs/*.jar
           if-no-files-found: error
