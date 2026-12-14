@@ -6,5 +6,5 @@
   "description": "Item-Größen, Small Totem/Shield, Low Fire, Drop-Schutz und Custom Items.",
   "environment": "client",
   "mixins": ["ernanntestweaks.mixins.json"],
-  "depends": { "fabricloader": ">=0.16.10", "minecraft": "1.21.4", "java": ">=21" }
+  "depends": { "fabricloader": ">=0.16.10", "minecraft": "1.21.11", "java": ">=21" }
 }
