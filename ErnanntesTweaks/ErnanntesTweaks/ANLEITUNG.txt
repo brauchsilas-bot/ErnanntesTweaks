@@ -1,0 +1,21 @@
+ErnanntesTweaks - Fabric, Minecraft Java 1.21.4
+
+JAR BAUEN (ohne PC-Programme, über GitHub):
+1. Auf github.com ein neues Repository anlegen.
+2. Den INHALT des Ordners ErnanntesTweaks hochladen (auch den versteckten Ordner .github).
+   Falls .github fehlt: "Add file > Create new file", Name .github/workflows/build.yml,
+   Inhalt aus der Datei kopieren.
+3. Tab "Actions" > build > nach dem grünen Haken unten "ErnanntesTweaks" herunterladen.
+
+JAR BAUEN (am PC): Java 21 und Gradle 8.12 installieren, im Ordner "gradle build".
+Die Jar liegt dann in build/libs/.
+
+INSTALLIEREN: Fabric Loader für 1.21.4 installieren, Jar in den mods-Ordner legen.
+
+BENUTZEN: ESC drücken, links auf "ET" klicken.
+
+CUSTOM ITEMS: "wooden_sword" sieht aus wie "netherite_sword". Für eigene Texturen
+ein Resource Pack mit assets/meinpack/items/schwert.json benutzen und als Ziel
+"meinpack:schwert" eintragen.
+
+Hinweis: Manche Server verbieten bestimmte Client-Mods. Vorher die Regeln lesen.

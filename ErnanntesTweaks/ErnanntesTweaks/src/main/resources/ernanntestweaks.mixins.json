@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "de.ernannt.tweaks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GameMenuMixin", "PlayerDropMixin", "InventoryDropMixin", "HeldItemMixin",
+             "DroppedItemMixin", "TotemPopMixin", "FireMixin", "ItemModelMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
