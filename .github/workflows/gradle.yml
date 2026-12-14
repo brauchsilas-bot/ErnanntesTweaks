@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Dateien herunterladen
+      - name: Repository herunterladen
         uses: actions/checkout@v4
 
       - name: Java 21 installieren
@@ -20,18 +20,17 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
 
-      - name: Gradle 8.12 einrichten
+      - name: Gradle einrichten
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.12'
 
-      - name: Mod bauen
+      - name: Minecraft Fabric Mod bauen
         run: gradle build
-        working-directory: ErnanntesTweaks
 
-      - name: Minecraft-Mod speichern
+      - name: JAR-Datei hochladen
         uses: actions/upload-artifact@v4
         with:
           name: ErnanntesTweaks
-          path: ErnanntesTweaks/build/libs/*.jar
-
+          path: '**/build/libs/*.jar'
+          if-no-files-found: error
